@@ -1,12 +1,12 @@
-#  Zahin Boost — Repository Tools
+# ⚡ Zahin Boost — Repository Tools
 
 Colección curada de utilidades portables, oficiales y de bajo nivel utilizadas por el ecosistema **Zahin Boost** para diagnóstico, ajuste de latencia, limpieza y optimización de hardware en Windows.
 
 ---
 
-##  Herramientas incluidas
+## 🛠️ Herramientas incluidas
 
-###  GPU y Drivers
+### 🎮 GPU y Drivers
 
 | Herramienta | Función principal | Nivel de riesgo |
 | :--- | :--- | :---: |
@@ -14,7 +14,7 @@ Colección curada de utilidades portables, oficiales y de bajo nivel utilizadas 
 | **`NVCleanstall_1.19.0.exe`** | Instalación personalizada y sin telemetría de drivers NVIDIA. | 🟢 Bajo |
 | **`MorePowerTool_Setup.exe`** | Ajuste avanzado de límites de potencia, frecuencias y voltajes en GPUs AMD. | 🔴 Avanzado |
 
-###  Latencia, Interrupciones y CPU
+### ⚡ Latencia, Interrupciones y CPU
 
 | Herramienta | Función principal | Nivel de riesgo |
 | :--- | :--- | :---: |

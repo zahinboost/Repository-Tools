@@ -40,7 +40,7 @@ Colección curada de utilidades portables, oficiales y de bajo nivel utilizadas 
 | Herramienta | Función principal | Nivel de riesgo |
 | :--- | :--- | :---: |
 | **`HWiNFO64.exe`** | Monitoreo detallado en tiempo real de sensores, temperaturas, voltajes y *thermal throttling*. | 🟢 Bajo |
-| **`DiskInfo64.exe`** | Diagnóstico S.M.A.R.T., estado de salud y temperatura de unidades SSD y NVMe. | 🟢 Bajo |
+| **`Hard Disk Sentinel.exe`** | Diagnóstico S.M.A.R.T., estado de salud y temperatura de unidades SSD y NVMe. | 🟢 Bajo |
 | **`Autoruns.exe`** | Control total de entradas de inicio automático, servicios, tareas programadas y drivers. | 🟡 Medio |
 | **`Process Explorer.exe`** | Administrador de tareas avanzado para inspeccionar hilos, consumo de CPU y handles. | 🟢 Bajo |
 | **`tcpview64.exe`** | Monitor en vivo de conexiones TCP/UDP activas y puertos abiertos por proceso. | 🟢 Bajo |
